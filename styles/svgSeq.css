@@ -1,0 +1,51 @@
+
+.steps-radio-container {
+    position: absolute;
+    top: 220px;
+    left: calc(3.5rem + 20px);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: 4px;
+
+    input[type='radio'] {
+        accent-color: #1976d2;
+        width: 18px;
+        height: 18px;
+        cursor: pointer;
+    }
+}
+
+.svg-header {
+    position: absolute;
+    top: calc(2.5rem + 56px);
+    left: 0;
+    width: 100%;
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    background-color: var(--bg-color);
+
+    g.participant-set {
+        rect.rect {
+            stroke: transparent;
+        }
+        line.border {
+            stroke: var(--schema-primary-bg-color);
+            &.bottom {
+                stroke: none;
+            }
+        }
+    }
+}
+
+.svg-header > svg,
+.svg-body > svg {
+    g {
+        &.shadow {
+            opacity: 0.2;
+            /*&:hover {
+                opacity: 1;
+            }*/
+        }
+    }
+}
